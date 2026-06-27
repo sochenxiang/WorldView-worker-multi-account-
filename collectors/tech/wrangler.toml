@@ -10,4 +10,4 @@ crons = ["*/5 * * * *"]
 # Create a KV namespace in THIS collector account, then replace the placeholder id.
 [[kv_namespaces]]
 binding = "NEWS_KV"
-id = "REPLACE_WITH_TECH_NEWS_KV_ID"
+id = "3002afb1dca2462c802f237bb230869a"
