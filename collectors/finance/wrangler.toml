@@ -1,0 +1,13 @@
+name = "worldview-collector-finance"
+main = "worker.js"
+compatibility_date = "2026-06-07"
+
+# This collector is dedicated to: Finance
+# It runs every 5 minutes and stores its own category cache in its own account/KV.
+[triggers]
+crons = ["*/5 * * * *"]
+
+# Create a KV namespace in THIS collector account, then replace the placeholder id.
+[[kv_namespaces]]
+binding = "NEWS_KV"
+id = "REPLACE_WITH_FINANCE_NEWS_KV_ID"
